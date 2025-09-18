@@ -15,7 +15,7 @@ class ItemListScreen extends StatelessWidget {
         title: Consumer<UserProfileProvider>(
           builder: (context, userProfileProvider, child) {
             return Text(
-              'รายการสินค้า {ผู้ใช้: $userProfileProvider.username})',
+              'รายการสินค้า {ผู้ใช้: ${userProfileProvider.username})',
             );
           },
         ),
